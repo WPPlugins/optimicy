@@ -1,0 +1,422 @@
+/**
+ * Huisstijl voor het enige scherm dat de klant van ons ziet in wp-admin.
+ *
+ * De tokens hieronder komen uit de brand guide 2026 (december). Die
+ * vervangt het brandbook v2.0; waar ze botsen, wint de nieuwe. Vier regels
+ * daaruit sturen dit scherm:
+ *
+ *   1. "Papier draagt, ink spreekt, oranje tekent." Warm papier als vlak,
+ *      witte kaarten erop, ink voor tekst en knoppen. Oranje zit in het
+ *      logo en in het texture-vlekje van de bevestigingschip, nergens als
+ *      tekst: oranje op wit haalt geen AA voor gewone tekst.
+ *   2. Tekst op signaaloranje of signaal-tint is ink, nooit wit.
+ *   3. Koppen in Bricolage Grotesque, body en UI in Inter. Boven de kop een
+ *      label-pill in signaal-tint in plaats van het oude mono-eyebrow.
+ *   4. Kaarten 18px rond met een rand van 1px en een zachte schaduw. Geen
+ *      gekleurde rand aan één kant van een blok; meldingen krijgen een
+ *      eigen vlak (keuze van Sam).
+ *
+ * Twee dingen die hier bewust anders zijn dan in de guide:
+ *
+ *   - Alles staat achter `.optimicy-wrap`. Dit draait in het beheerscherm
+ *     van iemand anders; wij verven zijn admin niet mee.
+ *   - De fonts komen uit de plugin zelf, niet van een font-CDN: dat zou een
+ *     verbinding met een derde partij betekenen vanuit de admin van een
+ *     klant, en WordPress.org staat het niet toe. Ze heten hier "Optimicy
+ *     Inter" en "Optimicy Bricolage", zodat ze niet botsen met een Inter
+ *     die een andere plugin op deze pagina laadt. Alleen de gewichten die
+ *     dit scherm gebruikt gaan mee: Inter 400 en 600, Bricolage 400.
+ *     Licenties (SIL OFL 1.1) staan ernaast in `fonts/`.
+ */
+
+@font-face {
+	font-family: "Optimicy Inter";
+	src: url("fonts/Inter-400.woff2") format("woff2");
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Optimicy Inter";
+	src: url("fonts/Inter-600.woff2") format("woff2");
+	font-weight: 600;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Optimicy Bricolage";
+	src: url("fonts/BricolageGrotesque-400.woff2") format("woff2");
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+
+.optimicy-wrap {
+	--o-signaal: #ff5a1f;
+	--o-signaal-tint: #ffe1d3;
+	--o-ink: #1a1a1a;
+	--o-papier: #f6f4f0;
+	--o-wit: #ffffff;
+	--o-body: #3d3d3d;
+	--o-muted-fg: #6b6b6b;
+	--o-line: #e8e4dd;
+	--o-line-sterk: #cfc9bf;
+	--o-positive: #1e7e34;
+	--o-negative: #c0392b;
+
+	--o-display: "Optimicy Bricolage", "Bricolage Grotesque", "Optimicy Inter", -apple-system, system-ui, sans-serif;
+	--o-sans: "Optimicy Inter", "Inter", -apple-system, system-ui, "Helvetica Neue", Arial, sans-serif;
+	--o-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+
+	--o-radius-sm: 8px;
+	--o-radius: 18px;
+	--o-shadow-soft: 0 1px 2px rgba(26, 26, 26, 0.04), 0 8px 24px -14px rgba(26, 26, 26, 0.12);
+
+	max-width: 860px;
+	margin: 24px 20px 48px 0;
+	padding: 28px 32px 32px;
+	background: var(--o-papier);
+	border-radius: var(--o-radius);
+	font-family: var(--o-sans);
+	color: var(--o-body);
+	font-size: 14px;
+	line-height: 1.6;
+}
+
+/* WordPress zet hier zijn eigen h1 neer. Die hebben we niet nodig: het merk
+ * staat al bovenaan, en twee koppen boven elkaar leest als een fout. */
+.optimicy-wrap > h1:first-child {
+	display: none;
+}
+
+/* ---------------------------------------------------------------- */
+/* Merk                                                              */
+/* ---------------------------------------------------------------- */
+
+/* De lockup in ink met het oranje signaal, het primaire logo op papier.
+ * Het SVG heeft de vrije ruimte (de diameter van de grootste bol) al om
+ * zich heen; 40px hoog maakt hem 181px breed, ruim boven het minimum van
+ * 110px uit de guide. */
+.optimicy-lockup {
+	display: block;
+	height: 40px;
+	width: auto;
+	margin: 0 0 20px -8px;
+}
+
+/* Label-pill boven de kop: signaal-tint met ink tekst. De klasse heet nog
+ * eyebrow; de PHP hoeft daar niet voor te veranderen. */
+.optimicy-wrap .optimicy-eyebrow {
+	display: inline-block;
+	padding: 3px 12px;
+	margin-bottom: 14px;
+	border-radius: 999px;
+	background: var(--o-signaal-tint);
+	color: var(--o-ink);
+	font-size: 12px;
+	font-weight: 600;
+	line-height: 1.6;
+}
+
+.optimicy-wrap h2 {
+	font-family: var(--o-display);
+	font-weight: 400;
+	font-size: 2rem;
+	line-height: 1.08;
+	letter-spacing: -0.02em;
+	text-wrap: balance;
+	color: var(--o-ink);
+	margin: 0 0 12px;
+	padding: 0;
+}
+
+.optimicy-wrap h3 {
+	font-family: var(--o-display);
+	font-weight: 400;
+	font-size: 1.25rem;
+	line-height: 1.2;
+	letter-spacing: -0.02em;
+	color: var(--o-ink);
+	margin: 0 0 10px;
+}
+
+.optimicy-wrap p {
+	margin: 0 0 18px;
+	max-width: 60ch;
+	font-size: 14px;
+	line-height: 1.6;
+	color: var(--o-body);
+}
+
+.optimicy-wrap p:last-child {
+	margin-bottom: 0;
+}
+
+.optimicy-wrap strong {
+	font-weight: 600;
+	color: var(--o-ink);
+}
+
+/* #6b6b6b haalt AA op wit (5,3:1) en op papier (4,9:1). */
+.optimicy-wrap .optimicy-stil {
+	color: var(--o-muted-fg);
+}
+
+/* Links in ink, niet in het blauw van wp-admin. Body-tekst is nooit oranje,
+ * dus alleen de onderstreping kleurt bij hover. */
+.optimicy-wrap a {
+	color: var(--o-ink);
+	text-decoration: underline;
+	text-decoration-thickness: 1px;
+	text-underline-offset: 3px;
+}
+
+.optimicy-wrap a:hover {
+	color: var(--o-ink);
+	text-decoration-color: var(--o-signaal);
+}
+
+/* Zichtbare focus voor toetsenbordgebruikers. Ink, omdat oranje op wit net
+ * aan de 3:1 voor niet-tekst zit en op papier eronder. */
+.optimicy-wrap a:focus-visible,
+.optimicy-wrap button:focus-visible {
+	outline: 2px solid var(--o-ink);
+	outline-offset: 2px;
+	box-shadow: none;
+}
+
+/* ---------------------------------------------------------------- */
+/* Kaarten: wit op papier                                            */
+/* ---------------------------------------------------------------- */
+
+.optimicy-kaart {
+	background: var(--o-wit);
+	border: 1px solid var(--o-line);
+	border-radius: var(--o-radius);
+	box-shadow: var(--o-shadow-soft);
+	padding: 30px 32px;
+	margin-bottom: 16px;
+}
+
+.optimicy-kaart:last-child {
+	margin-bottom: 0;
+}
+
+/* ---------------------------------------------------------------- */
+/* Knoppen: ink pil met witte tekst, tweede knop als outline in ink  */
+/* ---------------------------------------------------------------- */
+
+.optimicy-knop {
+	appearance: none;
+	display: inline-flex;
+	align-items: center;
+	height: 44px;
+	padding: 0 24px;
+	margin: 4px 0 0;
+	border: 1px solid var(--o-ink);
+	border-radius: 999px;
+	background: var(--o-ink);
+	color: var(--o-wit);
+	font-family: var(--o-sans);
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 1;
+	cursor: pointer;
+	transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+
+.optimicy-knop:hover {
+	color: var(--o-wit);
+	transform: translateY(-1px);
+	box-shadow: 0 2px 6px rgba(26, 26, 26, 0.06), 0 16px 32px -18px rgba(26, 26, 26, 0.24);
+}
+
+.optimicy-knop--rand {
+	background: transparent;
+	color: var(--o-ink);
+}
+
+.optimicy-knop--rand:hover {
+	color: var(--o-ink);
+	background: var(--o-papier);
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.optimicy-knop {
+		transition: none;
+	}
+
+	.optimicy-knop:hover {
+		transform: none;
+	}
+}
+
+.optimicy-wrap form {
+	display: inline-block;
+	margin: 0 8px 0 0;
+}
+
+/* ---------------------------------------------------------------- */
+/* Status                                                            */
+/* ---------------------------------------------------------------- */
+
+.optimicy-status {
+	font-size: 13px;
+	font-weight: 600;
+	color: var(--o-ink);
+	display: flex;
+	align-items: center;
+	gap: 9px;
+	margin-bottom: 18px;
+}
+
+/* De stip is herhaling van de tekst ernaast, geen eigen boodschap; groen
+ * blijft voor de status, zoals de guide het voor positieve data reserveert. */
+.optimicy-stip {
+	flex: 0 0 auto;
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+	background: var(--o-line-sterk);
+}
+
+.optimicy-stip--aan {
+	background: var(--o-positive);
+}
+
+/* ---------------------------------------------------------------- */
+/* De chip: het enige expressieve element op deze pagina             */
+/* ---------------------------------------------------------------- */
+
+.optimicy-chip {
+	display: flex;
+	width: fit-content;
+	align-items: center;
+	gap: 14px;
+	padding: 8px 18px 8px 8px;
+	margin-bottom: 22px;
+	border: 1px solid var(--o-line);
+	border-radius: 999px;
+	background: var(--o-wit);
+	box-shadow: var(--o-shadow-soft);
+	font-size: 13px;
+	color: var(--o-ink);
+	max-width: 100%;
+}
+
+/* Een uitsnede van het texture Oranje & Ink, het officiële bestand en geen
+ * CSS-gradient die het nadoet. 128 × 52 px, voor scherpte op retina. */
+.optimicy-vlek {
+	flex: 0 0 auto;
+	width: 64px;
+	height: 26px;
+	border-radius: 999px;
+	background: var(--o-ink) url("optimicy-textuur.webp") center / cover no-repeat;
+}
+
+.optimicy-chip code {
+	background: var(--o-papier);
+	border-radius: 6px;
+	padding: 2px 7px;
+	font-family: var(--o-mono);
+	font-size: 12px;
+	color: var(--o-ink);
+}
+
+/* ---------------------------------------------------------------- */
+/* Berichten                                                         */
+/* ---------------------------------------------------------------- */
+
+/* Een eigen vlak met een stip ervoor, geen gekleurde rand aan de zijkant.
+ * Fout staat in signaal-tint (de callout uit de guide), goed in papier. */
+.optimicy-melding {
+	position: relative;
+	padding: 12px 16px 12px 36px;
+	margin: 0 0 22px;
+	border-radius: var(--o-radius-sm);
+	background: var(--o-papier);
+	color: var(--o-ink);
+	max-width: 60ch;
+}
+
+.optimicy-melding::before {
+	content: "";
+	position: absolute;
+	left: 16px;
+	top: 19px;
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+	background: var(--o-positive);
+}
+
+.optimicy-melding--fout {
+	background: var(--o-signaal-tint);
+}
+
+.optimicy-melding--fout::before {
+	background: var(--o-negative);
+}
+
+/* Grijs haalt op signaal-tint geen 4,5:1; de toelichting wordt hier body. */
+.optimicy-melding .optimicy-stil {
+	color: var(--o-body);
+}
+
+/* ---------------------------------------------------------------- */
+/* Gegevens: labels in Inter, technische waarden in mono             */
+/* ---------------------------------------------------------------- */
+
+.optimicy-gegevens {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+.optimicy-gegevens th {
+	font-size: 13px;
+	font-weight: 600;
+	color: var(--o-ink);
+	text-align: left;
+	padding: 13px 20px 13px 0;
+	width: 190px;
+	vertical-align: top;
+	white-space: nowrap;
+	line-height: 1.6;
+	border-bottom: 1px solid var(--o-line);
+}
+
+.optimicy-gegevens td {
+	padding: 13px 0;
+	vertical-align: top;
+	border-bottom: 1px solid var(--o-line);
+	color: var(--o-body);
+	font-size: 13.5px;
+}
+
+.optimicy-gegevens tr:last-child th,
+.optimicy-gegevens tr:last-child td {
+	border-bottom: 0;
+}
+
+.optimicy-gegevens code {
+	background: none;
+	padding: 0;
+	font-family: var(--o-mono);
+	font-size: 12.5px;
+	color: var(--o-ink);
+	word-break: break-all;
+}
+
+.optimicy-let-op {
+	font-weight: 600;
+	color: var(--o-ink);
+}
+
+.optimicy-gegevens .optimicy-stil {
+	display: block;
+	margin-top: 4px;
+	color: var(--o-muted-fg);
+	font-size: 13px;
+}

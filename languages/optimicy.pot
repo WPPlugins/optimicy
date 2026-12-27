@@ -1,0 +1,322 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Optimicy 0.6.0\n"
+"Report-Msgid-Bugs-To: https://optimicy.com\n"
+"POT-Creation-Date: 2026-12-12 09:42+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: includes/class-optimicy-contact.php:67
+msgid "Every five minutes (Optimicy)"
+msgstr ""
+
+#: includes/class-optimicy-contact.php:116 includes/class-optimicy-rest.php:144
+msgid "This site is not connected to Optimicy."
+msgstr ""
+
+#: includes/class-optimicy-contact.php:119
+msgid "A sync with Optimicy is already running. Please try again in a minute."
+msgstr ""
+
+#. translators: %s: error message of the HTTP request
+#: includes/class-optimicy-contact.php:134
+#, php-format
+msgid "Optimicy cannot be reached from this server (%s)."
+msgstr ""
+
+#. translators: %d: HTTP status
+#: includes/class-optimicy-contact.php:143
+#, php-format
+msgid "Optimicy responded with status %d."
+msgstr ""
+
+#: includes/class-optimicy-contact.php:157
+msgid ""
+"Optimicy no longer recognises this connection. Please connect the site again."
+msgstr ""
+
+#: includes/class-optimicy-instellingen.php:26
+#: includes/class-optimicy-instellingen.php:27
+#: includes/class-optimicy-instellingen.php:202
+#: includes/class-optimicy-instellingen.php:207
+#: includes/class-optimicy-instellingen.php:331
+msgid "Optimicy"
+msgstr ""
+
+#: includes/class-optimicy-instellingen.php:47
+#: includes/class-optimicy-instellingen.php:78
+#: includes/class-optimicy-instellingen.php:97
+msgid "Access denied."
+msgstr ""
+
+#: includes/class-optimicy-instellingen.php:215
+msgid "Connecting failed."
+msgstr ""
+
+#: includes/class-optimicy-instellingen.php:222
+msgid "The connection has been removed."
+msgstr ""
+
+#: includes/class-optimicy-instellingen.php:226
+msgid "Synced with Optimicy."
+msgstr ""
+
+#: includes/class-optimicy-instellingen.php:232
+msgid "Syncing failed."
+msgstr ""
+
+#: includes/class-optimicy-instellingen.php:239
+msgid "Connection"
+msgstr ""
+
+#: includes/class-optimicy-instellingen.php:242
+msgid "This site is connected to Optimicy"
+msgstr ""
+
+#. translators: %s: name of the Optimicy project
+#: includes/class-optimicy-instellingen.php:250
+#, php-format
+msgid "Connected to %s"
+msgstr ""
+
+#: includes/class-optimicy-instellingen.php:254
+msgid "Connected"
+msgstr ""
+
+#: includes/class-optimicy-instellingen.php:259
+msgid ""
+"Optimicy reads content from this site and writes optimised texts back to it."
+msgstr ""
+
+#: includes/class-optimicy-instellingen.php:267
+msgid "Sync now"
+msgstr ""
+
+#: includes/class-optimicy-instellingen.php:275
+msgid "Disconnect"
+msgstr ""
+
+#: includes/class-optimicy-instellingen.php:279
+msgid "Connect this site to your project"
+msgstr ""
+
+#: includes/class-optimicy-instellingen.php:283
+msgid "Not connected yet"
+msgstr ""
+
+#: includes/class-optimicy-instellingen.php:286
+msgid ""
+"You log in to Optimicy and choose your project. There is nothing to copy or "
+"fill in; you do need an existing Optimicy account."
+msgstr ""
+
+#: includes/class-optimicy-instellingen.php:288
+msgid "No Optimicy account yet?"
+msgstr ""
+
+#: includes/class-optimicy-instellingen.php:289
+msgid "See the plans"
+msgstr ""
+
+#. translators: %s: name of the Optimicy project
+#: includes/class-optimicy-instellingen.php:299
+#, php-format
+msgid "Optimicy wants to connect this site to %s"
+msgstr ""
+
+#: includes/class-optimicy-instellingen.php:317
+msgid "Connect to Optimicy"
+msgstr ""
+
+#: includes/class-optimicy-instellingen.php:324
+msgid "Details"
+msgstr ""
+
+#: includes/class-optimicy-instellingen.php:326
+msgid ""
+"Useful if connecting fails. Optimicy first tries to reach this site directly "
+"at the address below; if a security plugin blocks that, the site fetches the "
+"work from Optimicy itself."
+msgstr ""
+
+#: includes/class-optimicy-instellingen.php:335
+msgid "This site"
+msgstr ""
+
+#: includes/class-optimicy-instellingen.php:339
+msgid "REST endpoint"
+msgstr ""
+
+#: includes/class-optimicy-instellingen.php:343
+msgid "SEO fields"
+msgstr ""
+
+#: includes/class-optimicy-instellingen.php:347
+msgid "No SEO plugin found."
+msgstr ""
+
+#: includes/class-optimicy-instellingen.php:348
+msgid ""
+"Without one, Optimicy cannot read or write SEO titles and meta descriptions."
+msgstr ""
+
+#. translators: %s: name of the SEO plugin
+#: includes/class-optimicy-instellingen.php:352
+#, php-format
+msgid "Optimicy writes to %s."
+msgstr ""
+
+#: includes/class-optimicy-instellingen.php:365
+msgid "Note:"
+msgstr ""
+
+#. translators: %s: comma-separated list of SEO plugins
+#: includes/class-optimicy-instellingen.php:368
+#, php-format
+msgid ""
+"several are active (%s). Each adds meta tags to your pages; deactivate one, "
+"otherwise there is no telling which one Google sees."
+msgstr ""
+
+#: includes/class-optimicy-instellingen.php:377
+msgid "Plugin version"
+msgstr ""
+
+#: includes/class-optimicy-instellingen.php:381
+msgid "Contact"
+msgstr ""
+
+#. translators: %s: time until the next contact, e.g. "3 minutes"
+#: includes/class-optimicy-instellingen.php:388
+#, php-format
+msgid "Every five minutes via WP-Cron; the next one in %s."
+msgstr ""
+
+#: includes/class-optimicy-instellingen.php:392
+msgid "Not scheduled (starts after connecting)."
+msgstr ""
+
+#: includes/class-optimicy-instellingen.php:412
+msgid "No contact with Optimicy yet."
+msgstr ""
+
+#. translators: %s: duration, e.g. "3 minutes"
+#: includes/class-optimicy-instellingen.php:418
+#, php-format
+msgid "%s ago"
+msgstr ""
+
+#. translators: 1: how long ago, 2: the error message
+#: includes/class-optimicy-instellingen.php:426
+#, php-format
+msgid "Last contact failed (%1$s): %2$s"
+msgstr ""
+
+#. translators: %s: how long ago
+#: includes/class-optimicy-instellingen.php:433
+#, php-format
+msgid "Last contact with Optimicy: %s."
+msgstr ""
+
+#: includes/class-optimicy-instellingen.php:438
+msgid ""
+"Optimicy cannot reach this site directly (often a security plugin or "
+"firewall), so this site fetches the work itself."
+msgstr ""
+
+#: includes/class-optimicy-instellingen.php:440
+msgid "Optimicy reaches this site directly."
+msgstr ""
+
+#. translators: %d: number of tasks
+#: includes/class-optimicy-instellingen.php:446
+#, php-format
+msgid "%d queued task was picked up."
+msgid_plural "%d queued tasks were picked up."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: error message of the HTTP request
+#: includes/class-optimicy-koppeling.php:212
+#, php-format
+msgid ""
+"Optimicy cannot be reached from this server (%s). Check that the site is "
+"allowed to make outgoing requests."
+msgstr ""
+
+#: includes/class-optimicy-koppeling.php:222
+msgid "unknown error"
+msgstr ""
+
+#. translators: 1: HTTP status, 2: error message from Optimicy
+#: includes/class-optimicy-koppeling.php:227
+#, php-format
+msgid "Optimicy refused the registration (%1$d: %2$s)."
+msgstr ""
+
+#: includes/class-optimicy-planning.php:222
+msgid "Invalid scheduling task."
+msgstr ""
+
+#: includes/class-optimicy-planning.php:227
+msgid "This post no longer exists in WordPress."
+msgstr ""
+
+#: includes/class-optimicy-planning.php:263
+msgid "This post is being edited in WordPress."
+msgstr ""
+
+#: includes/class-optimicy-planning.php:276
+msgid "WordPress did not confirm the new publication date."
+msgstr ""
+
+#: includes/class-optimicy-rest.php:153
+msgid "Invalid or missing Optimicy secret."
+msgstr ""
+
+#: includes/class-optimicy-rest.php:286
+msgid "This site has no public post types."
+msgstr ""
+
+#: includes/class-optimicy-rest.php:298
+msgid "None of the requested post types exist on this site."
+msgstr ""
+
+#: includes/class-optimicy-rest.php:401
+msgid ""
+"No supported SEO plugin is active on this site, so there is no field to "
+"write to."
+msgstr ""
+
+#: includes/class-optimicy-rest.php:409
+msgid "No items received."
+msgstr ""
+
+#. translators: %d: maximum number of items per request
+#: includes/class-optimicy-rest.php:418
+#, php-format
+msgid "At most %d items per request."
+msgstr ""
+
+#: includes/class-optimicy-rest.php:443
+msgid "not found"
+msgstr ""
+
+#: includes/class-optimicy-rest.php:452
+msgid "this connection does not expose this type of content"
+msgstr ""
+
+#: includes/class-optimicy-rest.php:460
+msgid "nothing to write"
+msgstr ""
+
+#: includes/class-optimicy-rest.php:470
+msgid "changed on the site since it was fetched"
+msgstr ""
